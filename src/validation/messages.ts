@@ -1,0 +1,23 @@
+export default {
+  string: "ຕ້ອງເປັນ string",
+  nonEmpty: "ຕ້ອງບໍ່ຫວ່າງເປົ່າ",
+  isoTimestamp: "ຕ້ອງເປັນ isoTimestamp",
+  isoDate: "ຕ້ອງເປັນ isoDate",
+  number: "ຕ້ອງເປັນ number",
+  maxLength: (requirement: number) => `ຄວາມຍາວສູງສຸດຕ້ອງບໍ່ເກີນ ${requirement}`,
+  minLength: (requirement: number) =>
+    `ຄວາມຍາວຕ່ຳສຸດຕ້ອງມີຢ່າງຫນ້ອຍ ${requirement}`,
+  email: "ຕ້ອງ​ເປັນ​ທີ່​ຢູ່ email ທີ່​ຖືກ​ຕ້ອງ",
+  boolean: "ຕ້ອງເປັນ boolean",
+  minValue: (requirement: number) => `ຄ່າໜ້ອຍທີ່ສຸດບໍ່ເກີນ ${requirement}`,
+  link: "ຕ້ອງເປັນລັກສະນະເປັນລີ້ງ",
+  enum: (requirement: string) => `ຈະຕ້ອງເລືອກຄ່າໃນ ${requirement} ຕົວນີ້`,
+  array: "ຈະຕ້ອງເປັນ array",
+  decimals: `ຮູບແບບທົດສະນິຍົມບໍ່ຖືກຕ້ອງ`,
+  hexColor: "ຮູບແບບສີ hex ບໍ່ຖືກຕ້ອງ",
+  integer: "ຕ້ອງເປັນຈຳນວນເຕັມ",
+  special: "ຕ້ອງມີອັກຂະລັກພິເສດ",
+  match: "ຕ້ອງຕົງກັນກັບລະຫັດຜ່ານ",
+  uppercase: "ຕ້ອງມີອັກສອນຕົວໃຫຍ່",
+  lowercase: "ຕ້ອງມີອັກສອນຕົວນ້ອຍ",
+};

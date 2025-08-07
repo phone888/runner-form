@@ -1,0 +1,16 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import "./index.css";
+import "./style/globals.css";
+import App from "./App.tsx";
+import { ToastProvider } from "./hooks/ToastProvider.tsx";
+
+ReactDOM.createRoot(document.getElementById("root")!).render(
+  <React.StrictMode>
+    <ToastProvider>
+      <App />
+    </ToastProvider>
+  </React.StrictMode>
+);
+
+// ແປງ ຟອນ ພາສາ ລາວ ແລະ form login

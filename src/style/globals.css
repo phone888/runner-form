@@ -1,0 +1,12 @@
+/* Import font */
+@font-face {
+  font-family: "Noto Serif Lao";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../assets/fonts/NotoSerifLao/NotoSerifLao-Regular.woff2")
+      format("woff2"),
+    url("../assets/fonts/NotoSerifLao/NotoSerifLao-Regular.woff") format("woff");
+}
+body {
+  font-family: "Noto Serif Lao", serif;
+}
