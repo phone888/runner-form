@@ -14,6 +14,8 @@ import {
 import { Input } from "../../../components/ui/input";
 import { Button } from "../../../components/ui/button";
 import { useToast } from "../../../hooks/use-toast";
+import { createUser } from "../repositories/user.service"; // ปรับ path ให้ตรงกับที่คุณเก็บฟังก์ชัน
+
 
 export default function UserForm({
   onUserCreated,

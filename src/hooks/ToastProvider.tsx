@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import * as ToastPrimitive from "@radix-ui/react-toast";
-import React, { createContext, useState } from "react";
+import { createContext, useState } from "react";
 
 type ToastType = "success" | "error" | "warning";
 
